@@ -1,6 +1,6 @@
 export const business = {
   name: 'Oak Mediation',
-  legalName: 'Oak Mediation Conflict Resolution, LLC',
+  legalName: 'Oak Mediation & Conflict Resolution, LLC',
   tagline: 'A thoughtful path toward resolution.',
   email: process.env.NEXT_PUBLIC_CONTACT_EMAIL || 'info@oakmediation.com',
 };
