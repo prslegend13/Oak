@@ -149,12 +149,12 @@ button.booking-rate:hover,button.booking-rate.is-selected { background:#e0e9da; 
 .calendar-toolbar > div { display:flex; align-items:center; gap:8px; font-weight:600; }
 .availability-dot { width:8px; height:8px; border-radius:50%; background:var(--forest); }
 .calendar-toolbar a,.calendar-fallback a { text-decoration:underline; }
-.booking-frame { display:block; width:100%; height:820px; border:0; background:white; }
+.booking-frame { display:block; width:100%; min-height:820px; height:auto; overflow:auto; border:0; background:white; }
 .calendar-fallback { padding:16px 24px; font-size:12px; border-top:1px solid #e0e6dc; }
 .calendar-unavailable { padding:50px 24px; }
 .calendar-unavailable p { margin-block:16px 24px; }
 .booking-disclaimer { max-width:900px; margin-top:26px; font-size:12px; line-height:1.8; }
-@media (max-width:850px) { .booking-panel { grid-template-columns:1fr; } .booking-sidebar { border-right:0; border-bottom:1px solid #d5dfd5; } .booking-rates { max-width:440px; } .booking-frame { height:900px; } }
+@media (max-width:850px) { .booking-panel { grid-template-columns:1fr; } .booking-sidebar { border-right:0; border-bottom:1px solid #d5dfd5; } .booking-rates { max-width:440px; } .booking-frame { min-height:900px; } }
 @media (max-width:400px) { .booking-page { padding-inline:12px; } .booking-sidebar { padding:24px 18px; } .calendar-toolbar { padding:16px; } }
 .booking-panel { grid-template-columns:350px minmax(0,1fr); }
 .booking-rate { align-items:flex-start; gap:12px; }
@@ -175,3 +175,21 @@ button.booking-rate:hover,button.booking-rate.is-selected { background:#e0e9da; 
 .privacy-policy ul { list-style:disc; padding-left:24px; margin-bottom:24px; }
 .privacy-policy li { margin-bottom:12px; }
 .privacy-policy p a { color:var(--forest); text-decoration:underline; overflow-wrap:anywhere; }
+.contact-with-manager { grid-template-columns:.8fr 1.2fr; }
+.inquiry-card { align-self:start; }
+.inquiry-detail { margin:12px 0 32px; padding-top:24px; border-top:1px solid #c7d2c0; }
+.inquiry-detail h3 { font-size:23px; margin:0 0 16px; }
+.inquiry-detail p { font-size:15px; }
+.manager-identity { display:grid; grid-template-columns:180px minmax(0,1fr); align-items:center; gap:24px; width:100%; margin-bottom:30px; }
+.manager-portrait { display:block; width:180px; height:auto; border:1px solid #dac69e; padding:5px; background:#ffffff10; }
+.manager-card .manager-identity h2 { margin:8px 0 14px; font-size:32px; }
+.manager-role { color:#dac69e; font-size:10px; text-transform:uppercase; letter-spacing:.15em; }
+.manager-tagline { font-family:var(--heading); font-style:italic; font-size:17px; color:#e5ebe3; }
+.manager-bio { font-size:15px; line-height:1.85; }
+.manager-bio p { margin-bottom:22px; }
+.manager-contact { border-top:1px solid #ffffff30; padding-top:26px; margin-top:4px; width:100%; }
+.manager-contact .contact-email { display:inline-block; margin-bottom:12px; }
+.manager-contact .contact-phones { margin-bottom:24px; }
+@media (max-width:1050px) and (min-width:761px) { .manager-identity { grid-template-columns:1fr; } }
+@media (max-width:760px) { .contact-with-manager { grid-template-columns:1fr; } .manager-identity { grid-template-columns:160px minmax(0,1fr); gap:20px; } .manager-portrait { width:160px; } }
+@media (max-width:480px) { .manager-identity { grid-template-columns:1fr; } .manager-portrait { width:180px; max-width:100%; } }
