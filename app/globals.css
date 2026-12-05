@@ -193,3 +193,4 @@ button.booking-rate:hover,button.booking-rate.is-selected { background:#e0e9da; 
 @media (max-width:1050px) and (min-width:761px) { .manager-identity { grid-template-columns:1fr; } }
 @media (max-width:760px) { .contact-with-manager { grid-template-columns:1fr; } .manager-identity { grid-template-columns:160px minmax(0,1fr); gap:20px; } .manager-portrait { width:160px; } }
 @media (max-width:480px) { .manager-identity { grid-template-columns:1fr; } .manager-portrait { width:180px; max-width:100%; } }
+.scale-booking-frame { display:block; width:100%; color-scheme:light; }

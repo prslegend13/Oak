@@ -1,6 +1,6 @@
 # Oak Mediation
 
-Next.js website for Oak Mediation & Conflict Resolution, LLC, with Cal.com booking for half-day and full-day mediation.
+Next.js website for Oak Mediation & Conflict Resolution, LLC, with Scale Mediation booking for half-day and full-day mediation.
 
 ## Run locally
 
@@ -10,20 +10,19 @@ Next.js website for Oak Mediation & Conflict Resolution, LLC, with Cal.com booki
 
 ## Booking
 
-The booking page embeds these Cal.com events:
+The booking page embeds the supplied Scale Mediation scheduler:
 
-- Half day: https://cal.com/prabhu-radhakrishnan-mrokay/half-day-mediation-1
-- Full day: https://cal.com/prabhu-radhakrishnan-mrokay/full-day-mediation
+https://app.scalemediation.com/embed/1b42b635-7865-4563-a363-41687bc0667b
 
-Public links are built into `components/CalBooking.tsx`, so deployments work without setting booking environment variables. Optional overrides are `NEXT_PUBLIC_CAL_HALF_DAY_URL` and `NEXT_PUBLIC_CAL_FULL_DAY_URL`. Set these before building and redeploy after changing them.
+`components/ScaleBooking.tsx` displays the calendar and handles `scale-embed-resize` messages. It checks the message origin, sending iframe, mediator ID, and height before resizing, and removes the listener when the component unmounts.
 
-Configure event durations, availability, connected calendars, invitee questions, fees, and any payment collection in Cal.com. Website fee labels do not configure payment amounts in the provider account. No API key is required to embed public events.
+No booking environment variables or API keys are needed. Manage availability, session choices, fees, and any payment collection in Scale Mediation. Website fee labels do not configure the provider account.
 
 ## Verify and deploy
 
 - Run `npm run build` for the production build.
 - Connect the GitHub repository to Vercel and deploy the Next.js application.
-- Test both event selectors, booking confirmations, time zones, and any enabled payment flow before accepting bookings.
+- Test the embedded calendar, booking confirmations, time zones, and any enabled payment flow before accepting bookings.
 - Keep `.env.local`, credentials, dependencies, and generated build folders out of Git.
 
 Privacy and mediation confidentiality practices should match the published policy and applicable mediation agreements.
